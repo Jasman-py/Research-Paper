@@ -1,0 +1,19 @@
+# Core scientific stack
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# Deep learning
+tensorflow>=2.8
+keras>=2.8
+
+# Transformers
+torch
+transformers
+datasets
+evaluate
+
+# Jupyter/optional (if you run in notebooks)
+notebook
